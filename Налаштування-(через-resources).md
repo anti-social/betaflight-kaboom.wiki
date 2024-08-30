@@ -21,7 +21,7 @@ resource LED_STRIP 1 C09
 
 ```
 resource LED_STRIP 1 NONE
-resource KABOOM 1 C09
+resource KABOOM C09
 ```
 
 ## AUX (налаштування пульта)
